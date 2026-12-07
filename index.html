@@ -278,6 +278,10 @@
         .pdf-link .new-badge {
             margin-left: 0;
         }
+        /* Sprungziele (Links mit #id) */
+        details[id] {
+            scroll-margin-top: 16px;
+        }
     </style>
 </head>
 <body>
@@ -298,10 +302,10 @@
     </a>
 
     <!-- GRUPPE 1: VM-DATEIEN -->
-    <details class="group-container" >
+    <details id="vereinsmeisterschaft" class="group-container" >
         <summary class="group-title">Vereinsmeisterschaft</summary>
         <div class="year-list">
-            <details class="year-container" open>
+            <details id="vereinsmeisterschaft-2027" class="year-container" open>
                 <summary class="year-title">2027</summary>
                 <ul class="pdf-list">
                     <li class="pdf-item">
@@ -336,7 +340,7 @@
                     </li>
                 </ul>
             </details>
-            <details class="year-container">
+            <details id="vereinsmeisterschaft-2026" class="year-container">
                 <summary class="year-title">2026</summary>
                 <ul class="pdf-list">
                     <li class="pdf-item">
@@ -362,10 +366,10 @@
         </div>
     </details>
 
-    <details class="group-container">
+    <details id="blitzturnier" class="group-container">
         <summary class="group-title">Blitzturnier</summary>
         <div class="year-list">
-            <details class="year-container" open>
+            <details id="blitzturnier-2027" class="year-container" open>
                 <summary class="year-title">2027</summary>
                 <ul class="pdf-list">
                     <li class="pdf-item">
@@ -379,7 +383,7 @@
         </div>
     </details>
 
-    <details class="group-container">
+    <details id="fischer-gedaechtnis" class="group-container">
         <summary class="group-title">Wolfgang-Fischer-Gedächtnisturnier</summary>
         <div class="year-list">
             <ul class="pdf-list">
@@ -390,7 +394,7 @@
                     </a>
                 </li>
             </ul>
-            <details class="year-container" open>
+            <details id="fischer-gedaechtnis-2026" class="year-container" open>
                 <summary class="year-title">2026</summary>
                 <ul class="pdf-list">
                     <li class="pdf-item">
@@ -417,10 +421,10 @@
     </details>
 
     <!-- NEU: JUGENDTURNIER -->
-    <details class="group-container" open>
+    <details id="jugendturnier" class="group-container" open>
         <summary class="group-title">Jugendturnier</summary>
         <div class="year-list">
-            <details class="year-container" open>
+            <details id="jugendturnier-2026-2027" class="year-container" open>
                 <summary class="year-title">2026/ 2027</summary>
                 <ul class="pdf-list">
                     <li class="pdf-item">
@@ -506,7 +510,7 @@
                     </li>
                 </ul>
             </details>
-            <details class="year-container">
+            <details id="jugendturnier-2025-2026" class="year-container">
                 <summary class="year-title">2025/ 2026</summary>
                 <ul class="pdf-list two-col">
                     <li class="pdf-item">
@@ -526,10 +530,10 @@
         </div>
     </details>
 
-    <details class="group-container">
+    <details id="sun-8x8-cup" class="group-container">
         <summary class="group-title">Sun 8×8 Cup</summary>
         <div class="year-list">
-            <details class="year-container" open>
+            <details id="sun-8x8-cup-2026" class="year-container" open>
                 <summary class="year-title">2026</summary>
                 <ul class="pdf-list">
                     <li class="pdf-item">
@@ -579,10 +583,10 @@
         </div>
     </details>
 
-    <details class="group-container">
+    <details id="u10-diamant-cup" class="group-container">
         <summary class="group-title">U10 Diamant-Cup</summary>
         <div class="year-list">
-            <details class="year-container" open>
+            <details id="u10-diamant-cup-2026" class="year-container" open>
                 <summary class="year-title">2026</summary>
                 <ul class="pdf-list">
                     <li class="pdf-item">
@@ -615,7 +619,7 @@
     </details>
 
     <!-- GRUPPE 2: ÜBRIGE DATEIEN -->
-    <details class="group-container">
+    <details id="historie" class="group-container">
         <summary class="group-title">Historie<span class="new-badge" role="img" aria-label="Neu aktualisiert" title="Neu aktualisiert"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Neu</span></summary>
         <ul class="pdf-list">
             <li class="pdf-item">
@@ -645,6 +649,23 @@
                     </li>
         </ul>
     </details>
+<script>
+  // Ankerlinks: index.html#jugendturnier öffnet den Block (samt übergeordneter Blöcke) und springt hin
+  function oeffneAusAnker() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    var d = el.tagName === "DETAILS" ? el : el.closest("details");
+    while (d) {
+      d.open = true;
+      d = d.parentElement ? d.parentElement.closest("details") : null;
+    }
+    el.scrollIntoView();
+  }
+  document.addEventListener("DOMContentLoaded", oeffneAusAnker);
+  window.addEventListener("hashchange", oeffneAusAnker);
+</script>
 <script>
   document.addEventListener("DOMContentLoaded", function() {
     // Generiert einen eindeutigen Zeitstempel (z.B. basierend auf der aktuellen Minute)

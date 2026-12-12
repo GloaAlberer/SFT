@@ -282,6 +282,28 @@
         details[id] {
             scroll-margin-top: 16px;
         }
+        /* Waagrechtes Sprungmenü zu den Blöcken */
+        .jump-menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: -10px 0 22px 0;
+        }
+        .jump-menu a {
+            padding: 4px 12px;
+            border: 1px solid #c8d1db;
+            border-radius: 999px;
+            background: #fff;
+            color: #0366d6;
+            font-size: 0.85em;
+            font-weight: bold;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .jump-menu a:hover {
+            background: #eef6ff;
+            border-color: #0366d6;
+        }
     </style>
 </head>
 <body>
@@ -291,6 +313,17 @@
         <span>Dokumente &amp; Ergebnisse</span>
         <img src="Logo-SFT.png" alt="SFT Logo" class="h1-logo-sft">
     </h1>
+
+    <!-- Sprungmenü zu den einzelnen Blöcken -->
+    <nav class="jump-menu" aria-label="Schnellnavigation">
+        <a href="#vereinsmeisterschaft">Vereinsmeisterschaft</a>
+        <a href="#blitzturnier">Blitzturnier</a>
+        <a href="#jugendturnier">Jugendturnier</a>
+        <a href="#fischer-gedaechtnis">Fischer-Gedächtnis</a>
+        <a href="#u10-diamant-cup">U10 Diamant-Cup</a>
+        <a href="#sun-8x8-cup">Sun 8×8 Cup</a>
+        <a href="#historie">Historie</a>
+    </nav>
 
     <!-- Link zur Bilderübersicht des Fotowettbewerbs -->
     <a class="photo-link" href="Bilderuebersicht.html" target="_blank">
@@ -375,30 +408,59 @@
                     </li>
                 </ul>
             </details>
-            <ul class="pdf-list">
-                <li class="pdf-item">
-                    <a class="pdf-link" href="2023_VM_Endstand.pdf" target="_blank">
-                        <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                        <span>2023 Endstand</span>
-                    </a>
-                </li>
-            </ul>
-            <ul class="pdf-list">
-                <li class="pdf-item">
-                    <a class="pdf-link" href="2013_VM_Endstand.pdf" target="_blank">
-                        <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                        <span>2013 Endstand</span>
-                    </a>
-                </li>
-            </ul>
-            <ul class="pdf-list">
-                <li class="pdf-item">
-                    <a class="pdf-link" href="2005_VM_Endstand.pdf" target="_blank">
-                        <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                        <span>2005 Endstand</span>
-                    </a>
-                </li>
-            </ul>
+            <details id="vereinsmeisterschaft-frueher" class="year-container">
+                <summary class="year-title">Früher<span class="new-badge" role="img" aria-label="Neu aktualisiert" title="Neu aktualisiert"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Neu</span></summary>
+                <ul class="pdf-list">
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2025_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2025 Endstand</span>
+                        </a>
+                    </li>
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2024_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2024 Endstand</span>
+                        </a>
+                    </li>
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2023_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2023 Endstand</span>
+                        </a>
+                    </li>
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2022_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2022 Endstand</span>
+                        </a>
+                    </li>
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2013_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2013 Endstand</span>
+                        </a>
+                    </li>
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2006_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2006 Endstand</span>
+                        </a>
+                    </li>
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2005_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2005 Endstand</span>
+                        </a>
+                    </li>
+                    <li class="pdf-item">
+                        <a class="pdf-link" href="2004_VM_Endstand.pdf" target="_blank">
+                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                            <span>2004 Endstand</span>
+                        </a>
+                    </li>
+                </ul>
+            </details>
         </div>
     </details>
 

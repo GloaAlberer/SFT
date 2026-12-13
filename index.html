@@ -229,6 +229,25 @@
             cursor: not-allowed;
         }
 
+        /* Jahres-Pillen (Früher): volle Breite, 6 pro Reihe, am Smartphone 4 */
+        .pdf-item .event-links.years {
+            flex: 1 1 100%;
+            grid-template-columns: repeat(6, 1fr);
+        }
+        @media (max-width: 560px) {
+            .pdf-item .event-links.years {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        .event-links a.disabled {
+            color: #6a737d;
+            background: transparent;
+            border-color: #d0d4d9;
+            opacity: 0.6;
+            pointer-events: none;
+            cursor: not-allowed;
+        }
+
         /* Dezenter Link zur Bilderübersicht (Fotowettbewerb) */
         .photo-link {
             display: inline-flex;
@@ -409,55 +428,37 @@
                 </ul>
             </details>
             <details id="vereinsmeisterschaft-frueher" class="year-container">
-                <summary class="year-title">Früher<span class="new-badge" role="img" aria-label="Neu aktualisiert" title="Neu aktualisiert"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Neu</span></summary>
+                <summary class="year-title">Früher</summary>
                 <ul class="pdf-list">
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2025_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2025 Endstand</span>
-                        </a>
-                    </li>
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2024_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2024 Endstand</span>
-                        </a>
-                    </li>
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2023_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2023 Endstand</span>
-                        </a>
-                    </li>
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2022_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2022 Endstand</span>
-                        </a>
-                    </li>
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2013_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2013 Endstand</span>
-                        </a>
-                    </li>
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2006_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2006 Endstand</span>
-                        </a>
-                    </li>
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2005_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2005 Endstand</span>
-                        </a>
-                    </li>
-                    <li class="pdf-item">
-                        <a class="pdf-link" href="2004_VM_Endstand.pdf" target="_blank">
-                            <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                            <span>2004 Endstand</span>
-                        </a>
+                    <li class="pdf-item event">
+                        <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                        <span class="event-name">Endstand</span>
+                        <span class="event-links years">
+                            <a href="2027_VM_Endstand.pdf" target="_blank">2027</a>
+                            <a href="2026_VM_Endstand.pdf" target="_blank">2026</a>
+                            <a href="2025_VM_Endstand.pdf" target="_blank">2025</a>
+                            <a href="2024_VM_Endstand.pdf" target="_blank">2024</a>
+                            <a href="2023_VM_Endstand.pdf" target="_blank">2023</a>
+                            <a href="2022_VM_Endstand.pdf" target="_blank">2022</a>
+                            <a href="2021_VM_Endstand.pdf" target="_blank" class="disabled" aria-disabled="true" tabindex="-1">2021</a>
+                            <a href="2020_VM_Endstand.pdf" target="_blank" class="disabled" aria-disabled="true" tabindex="-1">2020</a>
+                            <a href="2019_VM_Endstand.pdf" target="_blank">2019</a>
+                            <a href="2018_VM_Endstand.pdf" target="_blank">2018</a>
+                            <a href="2017_VM_Endstand.pdf" target="_blank">2017</a>
+                            <a href="2016_VM_Endstand.pdf" target="_blank">2016</a>
+                            <a href="2015_VM_Endstand.pdf" target="_blank">2015</a>
+                            <a href="2014_VM_Endstand.pdf" target="_blank">2014</a>
+                            <a href="2013_VM_Endstand.pdf" target="_blank">2013</a>
+                            <a href="2012_VM_Endstand.pdf" target="_blank">2012</a>
+                            <a href="2011_VM_Endstand.pdf" target="_blank">2011</a>
+                            <a href="2010_VM_Endstand.pdf" target="_blank">2010</a>
+                            <a href="2009_VM_Endstand.pdf" target="_blank">2009</a>
+                            <a href="2008_VM_Endstand.pdf" target="_blank">2008</a>
+                            <a href="2007_VM_Endstand.pdf" target="_blank">2007</a>
+                            <a href="2006_VM_Endstand.pdf" target="_blank">2006</a>
+                            <a href="2005_VM_Endstand.pdf" target="_blank">2005</a>
+                            <a href="2004_VM_Endstand.pdf" target="_blank">2004</a>
+                        </span>
                     </li>
                 </ul>
             </details>

@@ -272,6 +272,18 @@
             height: 20px;
             flex-shrink: 0;
         }
+        /* Schnelllinks (Termine, Bildübersicht): nebeneinander, bei Platzmangel untereinander */
+        .quick-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: -6px 0 20px 0;
+            padding-top: 14px;
+            border-top: 2px solid #eaecef;
+        }
+        .quick-links .photo-link {
+            margin: 0;
+        }
         /* Hinweis neben einer Gruppenüberschrift: Inhalte wurden neu eingestellt bzw. aktualisiert */
         .new-badge {
             display: inline-flex;
@@ -344,14 +356,25 @@
         <a href="#historie">Historie</a>
     </nav>
 
-    <!-- Link zur Bilderübersicht des Fotowettbewerbs -->
-    <a class="photo-link" href="Bilderuebersicht.html" target="_blank">
-        <svg class="photo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-            <circle cx="12" cy="13" r="4"/>
-        </svg>
-        <span>Fotowettbewerb 2026 &ndash; Bildübersicht</span>
-    </a>
+    <div class="quick-links">
+        <!-- Link zu den Terminen -->
+        <a class="photo-link" href="SFT_Termine.pdf" target="_blank">
+            <svg class="photo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <path d="M16 2v4M8 2v4M3 10h18"/>
+            </svg>
+            <span>Termine</span>
+        </a>
+
+        <!-- Link zur Bilderübersicht des Fotowettbewerbs -->
+        <a class="photo-link" href="Bilderuebersicht.html" target="_blank">
+            <svg class="photo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+            </svg>
+            <span>Fotowettbewerb 2026 &ndash; Bildübersicht</span>
+        </a>
+    </div>
 
     <!-- GRUPPE 1: VM-DATEIEN -->
     <details id="vereinsmeisterschaft" class="group-container" open>

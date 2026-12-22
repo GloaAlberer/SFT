@@ -272,6 +272,24 @@
             height: 20px;
             flex-shrink: 0;
         }
+        /* Festtagsblitzserie: Erklärtext und Saison-Pillen (7 pro Reihe, am Smartphone 4) */
+        .group-intro {
+            margin: 0;
+            padding: 14px 16px 6px 16px;
+            font-size: 0.95em;
+            line-height: 1.5;
+            color: #57606a;
+        }
+        .pdf-item .event-links.seasons {
+            flex: 1 1 100%;
+            grid-template-columns: repeat(7, 1fr);
+        }
+        @media (max-width: 560px) {
+            .pdf-item .event-links.seasons {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
         /* Schnelllinks (Termine, Bildübersicht): nebeneinander, bei Platzmangel untereinander */
         .quick-links {
             display: flex;
@@ -354,6 +372,7 @@
         <a href="#u10-diamant-cup">U10 Diamant-Cup</a>
         <a href="#sun-8x8-cup">Sun 8×8 Cup</a>
         <a href="#historie">Historie</a>
+        <a href="#festtagsblitz">Festtagsblitz</a>
     </nav>
 
     <div class="quick-links">
@@ -504,7 +523,7 @@
     </details>
 
     <!-- NEU: JUGENDTURNIER -->
-    <details id="jugendturnier" class="group-container" open>
+    <details id="jugendturnier" class="group-container">
         <summary class="group-title">Jugendturnier</summary>
         <div class="year-list">
             <details id="jugendturnier-2026-2027" class="year-container" open>
@@ -518,7 +537,7 @@
                     </li>
                     <li class="pdf-item event">
                         <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                        <span class="event-name">Zwischenstand<span class="new-badge" role="img" aria-label="Neu aktualisiert" title="Neu aktualisiert"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Neu</span></span>
+                        <span class="event-name">Zwischenstand</span>
                         <span class="event-links">
                             <a href="2026_2027ZwischenstandA.pdf" target="_blank">A</a>
                             <a href="2026_2027ZwischenstandA1A2.pdf" target="_blank">A1 &amp; A2</a>
@@ -531,14 +550,14 @@
                         <a class="pdf-link" href="2026_2027KreuztabelleA.pdf" target="_blank">
                             <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
                             <span>Kreuztabelle A</span>
-                            <span class="new-badge" role="img" aria-label="Neu aktualisiert" title="Neu aktualisiert"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Neu</span>
+                            
                         </a>
                     </li>
                 </ul>
                 <ul class="pdf-list">
                     <li class="pdf-item event">
                         <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
-                        <span class="event-name">Ergebnis Weihnachten<span class="new-badge" role="img" aria-label="Neu aktualisiert" title="Neu aktualisiert"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Neu</span></span>
+                        <span class="event-name">Ergebnis Weihnachten</span>
                         <span class="event-links">
                             <a href="20261210Endstand.pdf" target="_blank">A</a>
                             <a href="20261210EndstandA1A2.pdf" target="_blank">A1 &amp; A2</a>
@@ -778,6 +797,27 @@
                             <span>Vorstandschaft</span>
                         </a>
                     </li>
+        </ul>
+    </details>
+
+    <!-- GRUPPE 3: FESTTAGSBLITZ -->
+    <details id="festtagsblitz" class="group-container">
+        <summary class="group-title">Festtagsblitz</summary>
+        <p class="group-intro">Seit Jahr(zehnt)en ist die Festtagsblitzserie, bestehend aus Stefani-Blitz (26.12.), Neujahrs-Blitz (1.1.) und Dreikönigs-Blitz (6.1.) Tradition in Salzburg und im Chiem- und Rupertigau. Der Schachklub HSK Pjesak, der 1. Halleiner Schachklub und der ASK Salzburg tragen das Turnier aus. In früheren Jahren fanden die Turniere auch beim Post SV Salzburg und 1. SSK 1910 Mozart statt.</p>
+        <ul class="pdf-list">
+            <li class="pdf-item event">
+                <img src="Sumatra_PDF_logo.png" alt="PDF" class="pdf-icon">
+                <span class="event-name">Endstand der Turnierserie</span>
+                <span class="event-links seasons">
+                            <a href="Festtagsblitzserie_2025_26.pdf" target="_blank">2025/26</a>
+                            <a href="Festtagsblitzserie_2022_23.pdf" target="_blank">2022/23</a>
+                            <a href="Festtagsblitzserie_2018_19.pdf" target="_blank">2018/19</a>
+                            <a href="Festtagsblitzserie_2017_18.pdf" target="_blank">2017/18</a>
+                            <a href="Festtagsblitzserie_2013_14.pdf" target="_blank">2013/14</a>
+                            <a href="Festtagsblitzserie_2012_13.pdf" target="_blank">2012/13</a>
+                            <a href="Festtagsblitzserie_2010_11.pdf" target="_blank">2010/11</a>
+                </span>
+            </li>
         </ul>
     </details>
 <script>
